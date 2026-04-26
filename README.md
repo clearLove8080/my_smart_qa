@@ -17,7 +17,7 @@ pip install -r requirements.txt
 ### 2) 启动应用
 
 ```bash
-python app.py
+python3 app.py
 ```
 
 启动后在浏览器中打开命令行输出的地址（默认 `http://127.0.0.1:7860`）。
